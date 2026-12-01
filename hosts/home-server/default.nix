@@ -16,6 +16,7 @@
       ../../modules/prowlarr.nix
       ../../modules/cross-seed.nix
       ../../modules/ollama.nix
+      ../../modules/microsocks.nix
     ];
 
   # Bootloader.
@@ -55,6 +56,7 @@
     48010
     50300
     11434
+    1080
   ];
 
   networking.firewall.allowedUDPPortRanges = [
