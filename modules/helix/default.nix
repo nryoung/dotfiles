@@ -154,6 +154,15 @@
           auto-format = true;
         }
         {
+          name = "ruby";
+          language-servers = [ "solargraph" ];
+          formatter = {
+            command = "bundle";
+            args = [ "exec" "rubocop" "--stdin" "%{buffer_name}" "-a" "--stderr" "--fail-level" "fatal" ];
+          };
+          auto-format = false;
+        }
+        {
           name = "rust";
           language-servers = [ "rust-analyzer" ];
           auto-format = true;

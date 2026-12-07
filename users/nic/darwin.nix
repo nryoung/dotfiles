@@ -77,6 +77,7 @@ in
     pkgs.terraform
     pkgs.zola
     pkgs.opencode
+    pkgs.wireshark-cli
     nil
     ripgrep
     starship
