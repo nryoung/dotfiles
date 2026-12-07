@@ -22,6 +22,7 @@
       pull.ff = "only";
       push.default = "current";
       fetch.prune = true;
+      url."git@github.com:".insteadOf = "https://github.com/";
     };
 
     includes = [{

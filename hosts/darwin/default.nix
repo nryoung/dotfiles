@@ -82,6 +82,7 @@
     onActivation.cleanup = "zap";
     taps = [
       "satrik/togglemute"
+      "pasrom/meeting-transcriber"
     ];
     brews = [
       "asdf"
@@ -104,7 +105,6 @@
     casks = [
       "1password"
       "alfred"
-      "calibre"
       "cryptomator"
       "discord"
       "dbeaver-community"
@@ -117,6 +117,7 @@
       "insomnia"
       "kiro-cli"
       "localsend"
+      "meeting-transcriber"
       "moonlight"
       "obsidian"
       "orbstack"
