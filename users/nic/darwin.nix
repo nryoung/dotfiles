@@ -76,7 +76,7 @@ in
     pkgs.rustup
     pkgs.terraform
     pkgs.zola
-    pkgs.opencode
+    pkgs.omp
     pkgs.wireshark-cli
     nil
     ripgrep
