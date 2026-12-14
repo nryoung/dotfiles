@@ -10,6 +10,7 @@ in
 {
 
   imports = [
+    inputs.omp.homeManagerModules.default
     ../../modules/firefox.nix
     ../../modules/fish
     ../../modules/git.nix
@@ -19,7 +20,7 @@ in
     ../../modules/zsh.nix
     ../../modules/zellij
     ../../modules/hammerspoon
-    ../../modules/opencode.nix
+    ../../modules/omp.nix
   ];
 
   home = {
@@ -76,7 +77,6 @@ in
     pkgs.rustup
     pkgs.terraform
     pkgs.zola
-    pkgs.omp
     pkgs.wireshark-cli
     nil
     ripgrep

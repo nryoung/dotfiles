@@ -40,6 +40,12 @@
     luciole = {
       url = "github:noctalia-dev/luciole/cachix";
     };
+
+    # oh-my-pi: omp coding agent + home-manager module
+    omp = {
+      url = "github:can1357/oh-my-pi";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
