@@ -15,7 +15,7 @@
       ../../modules/audiobookshelf.nix
       ../../modules/prowlarr.nix
       ../../modules/cross-seed.nix
-      ../../modules/ollama.nix
+      ../../modules/llama-cpp.nix
       ../../modules/microsocks.nix
     ];
 
