@@ -13,4 +13,22 @@
       input.confirmInterrupt = true;
     };
   };
+  # Custom provider config for omp (separate from settings/config.yml)
+  home.file.".omp/agent/models.yml".text = builtins.toJSON {
+    providers = {
+      homeserver = {
+        baseUrl = "http://10.0.0.99:11434/v1";
+        api = "openai-completions";
+        auth = "none";
+        models = [
+          {
+            id = "qwen4-merged";
+            name = "Qwen4 Merged (Home)";
+            contextWindow = 65536;
+            maxTokens = 8192;
+          }
+        ];
+      };
+    };
+  };
 }
