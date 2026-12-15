@@ -56,8 +56,8 @@ if status is-interactive
 
     # set kiro aliases
     alias kiro='kiro-cli --tui'
-    # opencode alias for local LLM
-    alias ai='opencode'
+    # omp alias for local LLM
+    alias ai='omp'
 
     alias okiro='/opt/homebrew/bin/kiro-cli'
 

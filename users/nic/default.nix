@@ -15,7 +15,8 @@
     ../../modules/noctalia
     ../../modules/wezterm
     ../../modules/zellij
-    ../../modules/opencode.nix
+    inputs.omp.homeManagerModules.default
+    ../../modules/omp.nix
     ../../modules/pegasus
   ];
 
@@ -73,7 +74,6 @@
     pkgs.sshfs
     pkgs.vlc
     pkgs.zola
-    pkgs.opencode
     ripgrep
     starship
     wezterm

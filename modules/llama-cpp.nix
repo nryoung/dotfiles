@@ -58,7 +58,7 @@ let
       ttl = 600;
     };
 
-  # Model IDs are the exact strings opencode uses in modules/opencode.nix,
+  # Model IDs are the exact strings omp uses in modules/omp.nix,
   # so the consumer side needs zero changes.
   #
   # Per-model knobs:
