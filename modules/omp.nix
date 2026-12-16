@@ -11,6 +11,7 @@
       skills.enabled = true;
       skills.customDirectories = [ "${config.home.homeDirectory}/.kiro/skills" ];
       input.confirmInterrupt = true;
+      memory.backend = "mnemopi";
     };
   };
   # Custom provider config for omp (separate from settings/config.yml)
