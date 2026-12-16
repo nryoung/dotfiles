@@ -42,6 +42,19 @@ let
         "-fa"
         "on"
         "--no-webui"
+
+        # physical cores for decode GEMMs, SMT for batch/prefill
+        "-t"
+        "8"
+        "--threads-batch"
+        "16"
+
+        # real chat template -> correct tool-call formatting for omp
+        "--jinja"
+
+        # reuse KV blocks across omp's repeated multi-turn prefixes
+        "--cache-reuse"
+        "256"
       ] ++ moeArgs ++ (m.extraArgs or [ ]);
     in
     {
@@ -54,8 +67,8 @@ let
         "\${PORT}"
       ] ++ serverArgs);
 
-      # mirrors OLLAMA_KEEP_ALIVE=10m: unload after 10 minutes idle
-      ttl = 600;
+      # cold load costs ~10 min; don't pay it after a short coffee break
+      ttl = 3600;
     };
 
   # Model IDs are the exact strings omp uses in modules/omp.nix,
@@ -78,6 +91,11 @@ let
       # Also drop `ctx` to 32768 first if VRAM runs short -- the KV cache
       # scales with context and freeing it is cheaper than more RAM offload.
       nCpuMoe = 36;
+
+      # Optional experiment: cheaper KV frees VRAM, which lets you lower
+      # nCpuMoe — faster on EVERY token, not just load time. A/B test:
+      #   ctx = 32768;
+      #   nCpuMoe = 32;
     };
   };
 
