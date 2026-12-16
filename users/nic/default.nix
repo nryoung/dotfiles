@@ -11,8 +11,8 @@
     ../../modules/git.nix
     ../../modules/helix
     ../../modules/newsboat.nix
-    ../../modules/niri.nix
     ../../modules/noctalia
+    ../../modules/umbriel.nix
     ../../modules/wezterm
     ../../modules/zellij
     inputs.omp.homeManagerModules.default

@@ -63,8 +63,8 @@
   # luciole
   programs.luciole.enable = true;
 
-  # niri wayland compositor
-  programs.niri.enable = true;
+  # umbriel wayland compositor
+  programs.umbriel.enable = true;
 
   # Enable tailscale
   services.tailscale.enable = true;
@@ -142,8 +142,6 @@
     just
     tailscale
     wget
-    # xwayland compatibility for niri
-    xwayland-satellite
   ];
 
   environment.sessionVariables.GST_PLUGIN_SYSTEM_PATH_1_0 = lib.makeSearchPathOutput "lib" "lib/gstreamer-1.0" (with pkgs.gst_all_1; [

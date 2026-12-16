@@ -24,10 +24,9 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # niri wayland compositor
-    niri-flake = {
-      url = "git+https://codeberg.org/BANanaD3V/niri-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
+    # umbriel wayland compositor
+    umbriel = {
+      url = "github:noctalia-dev/umbriel/cachix";
     };
 
     # noctalia desktop shell
@@ -53,7 +52,7 @@
     , nixpkgs
     , home-manager
     , nix-darwin
-    , niri-flake
+    , umbriel
     , noctalia
     , luciole
     , ...
@@ -70,7 +69,7 @@
           # > Our main nixos configuration file <
           modules = [
             ./hosts/nixos
-            niri-flake.nixosModules.default
+            umbriel.nixosModules.default
             luciole.nixosModules.default
             home-manager.nixosModules.home-manager
             {

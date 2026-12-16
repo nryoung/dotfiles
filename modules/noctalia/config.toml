@@ -5,7 +5,7 @@
 [shell]
 font_family = "Fira Code"
 lang = "en"
-niri_overview_type_to_launch_enabled = true
+umbriel_overview_type_to_launch_enabled = true
 polkit_agent = true
 settings_show_advanced = true
 telemetry_enabled = true          # default is false; this sends a startup ping
@@ -81,7 +81,7 @@ wallpaper_scheme = "m3-tonal-spot"
 sync_color_scheme = true          # was colorSchemes.syncGsettings
 
 [theme.templates]
-builtin_ids = [ "btop", "gtk3", "gtk4", "helix", "kitty", "niri", "qt", "starship" ]
+builtin_ids = [ "btop", "gtk3", "gtk4", "helix", "kitty", "umbriel", "qt", "starship" ]
 community_ids = [ "spicetify", "zen-browser", "discord", "neovim", "prismlauncher", "steam", "fuzzel", "yazi" ]
 
 # ---------------------------------------------------------------- bar
