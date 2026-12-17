@@ -28,6 +28,12 @@
             contextWindow = 65536;
             maxTokens = 8192;
           }
+          {
+            id = "gemma4-12b";
+            name = "Gemma 4 12B (Home)";
+            contextWindow = 32768; # match m.ctx
+            maxTokens = 4096;
+          }
         ];
       };
     };

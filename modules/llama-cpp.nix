@@ -97,6 +97,20 @@ let
       #   ctx = 32768;
       #   nCpuMoe = 32;
     };
+    "gemma4-12b" = {
+      file = "gemma-4-12B-it-qat-UD-Q4_K_XL.gguf";
+      ctx = 32768;
+      # Dense 12B, fits fully in VRAM — leave nCpuMoe unset.
+      # Google's recommended sampling for Gemma 4:
+      extraArgs = [
+        "--temp"
+        "1.0"
+        "--top-p"
+        "0.95"
+        "--top-k"
+        "64"
+      ];
+    };
   };
 
   modelEntries = lib.mapAttrs mkModel models;

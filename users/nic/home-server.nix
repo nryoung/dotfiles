@@ -11,6 +11,9 @@
     ../../modules/helix
     ../../modules/pegasus
     ../../modules/retroarch
+    ../../modules/zellij
+    inputs.omp.homeManagerModules.default
+    ../../modules/omp.nix
   ];
 
   home = {
