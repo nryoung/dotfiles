@@ -109,6 +109,14 @@ let
         "0.95"
         "--top-k"
         "64"
+
+        # omp fires concurrent requests (main turn + speculative handoff
+        # compaction); with auto -np the 32768-token unified KV pool splits
+        # across 4 slots and concurrent prompts exhaust it -> 500 "Context
+        # size has been exceeded". Serialize like qwen4-merged, whose auto
+        # -np picks a single 65536 slot.
+        "--parallel"
+        "1"
       ];
     };
   };
