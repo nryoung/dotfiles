@@ -127,6 +127,8 @@ keybinds clear-defaults=true {
             }
             SwitchToMode "locked"
         }
+        bind "[" { FocusGuestSession; }
+        bind "]" { FocusHostSession; }
     }
     shared_among "normal" "locked" {
         bind "Alt left" { MoveFocusOrTab "left"; }
