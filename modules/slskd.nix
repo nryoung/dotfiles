@@ -19,6 +19,13 @@
       shares = {
         directories = [ "/media/Movies" "/media/Books" "/media/Shows" "/media/Music" "/media/Audio Books" ];
       };
+      transfers = {
+        groups = {
+          blacklisted = {
+            members = [ "buckycarbon" ];
+          };
+        };
+      };
     };
   };
 }
