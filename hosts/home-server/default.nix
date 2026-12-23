@@ -187,6 +187,14 @@
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
+  environment.sessionVariables = {
+    # Keep NVIDIA's driver shader cache from being pruned at the 1 GiB default
+    # cap; Steam's SKIP_CLEANUP alone is ignored (Valve#11392 / NVIDIA 4932793).
+    # Must match the export in pegasus-wrapper.sh — inconsistent values wipe the cache.
+    __GL_SHADER_DISK_CACHE_SIZE = "16000000000";
+    __GL_SHADER_DISK_CACHE_SKIP_CLEANUP = "1";
+  };
+
   environment.systemPackages = with pkgs; [
     curl
     git
